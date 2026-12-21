@@ -95,9 +95,6 @@ const victor = {
 | Project | Description | Tech |
 |---------|-------------|------|
 | [🤖 AI PA System](https://github.com/G3NZU) | AI-powered personal assistant for a construction company — dashboard, LLM chat, email integration with auto-drafting & more *(private repo)* | TypeScript · Next.js · AI |
-| [💼 Work Tracker](https://github.com/G3NZU/work-tracker) | Track and manage work hours across projects | TypeScript |
-| [💰 Budget Tracker](https://github.com/G3NZU/budget_tracker) | Mobile app to track income, expenses & budget | TypeScript · React Native |
-| [📦 Stock System](https://github.com/G3NZU/stock_system) | Inventory management for construction companies | TypeScript |
 | [🧠 Algorithm Playground](https://github.com/G3NZU/python-algorithm-playground) | Python algorithm challenges & problem solving | Python |
 | [🎓 University Dissertation](https://github.com/G3NZU/University_Dissertation) | ML & Data Science academic research project | Python · Jupyter |
 | [💅 Goddess of Nails](https://github.com/G3NZU/the-goddess-of-nails-website) | Client website for a nail salon business | TypeScript · Next.js |
